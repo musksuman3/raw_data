@@ -1,8 +1,8 @@
 {
   "export_type": "all_ticker_scores_from_existing_daily_workflow",
   "note": "Created from scores_chunk_*.json artifacts. Scanner was not run a second time. Norm and percentile are globally recomputed after all chunks are merged.",
-  "generated_at_utc": "2026-12-30T04:02:12+00:00",
-  "ticker_count": 3001,
+  "generated_at_utc": "2026-12-31T04:04:09+00:00",
+  "ticker_count": 3077,
   "chunks_seen": [
     1,
     2,
@@ -11,57 +11,57 @@
   "duplicate_ticker_count": 0,
   "duplicate_tickers": [],
   "source_score_files": [
-    "/Users/sumanramanpoudel/actions-runner-mmm/_work/MMM/MMM/reports/scores_chunk_1_2026-12-29_2020.json",
-    "/Users/sumanramanpoudel/actions-runner-mmm/_work/MMM/MMM/reports/scores_chunk_2_2026-12-29_2109.json",
-    "/Users/sumanramanpoudel/actions-runner-mmm/_work/MMM/MMM/reports/scores_chunk_3_2026-12-29_2200.json"
+    "/Users/sumanramanpoudel/actions-runner-mmm/_work/MMM/MMM/reports/scores_chunk_1_2026-12-30_2023.json",
+    "/Users/sumanramanpoudel/actions-runner-mmm/_work/MMM/MMM/reports/scores_chunk_2_2026-12-30_2112.json",
+    "/Users/sumanramanpoudel/actions-runner-mmm/_work/MMM/MMM/reports/scores_chunk_3_2026-12-30_2201.json"
   ],
   "input_snapshots": {
-    "/Users/sumanramanpoudel/actions-runner-mmm/_work/MMM/MMM/reports/scores_chunk_1_2026-12-29_2020.json": {
-      "path": "/Users/sumanramanpoudel/actions-runner-mmm/_work/MMM/MMM/reports/scores_chunk_1_2026-12-29_2020.json",
+    "/Users/sumanramanpoudel/actions-runner-mmm/_work/MMM/MMM/reports/scores_chunk_1_2026-12-30_2023.json": {
+      "path": "/Users/sumanramanpoudel/actions-runner-mmm/_work/MMM/MMM/reports/scores_chunk_1_2026-12-30_2023.json",
       "present": true,
-      "sha256": "5122ae20a172ce4b9e59d6b742b2a002acdac67e088db0fe4a331a844ca68bc5",
-      "size_bytes": 1227680
+      "sha256": "8c663256b32df1ec8d9d0b8554c2ae907a57b78c8477530560739e27f38dbc08",
+      "size_bytes": 1358681
     },
-    "/Users/sumanramanpoudel/actions-runner-mmm/_work/MMM/MMM/reports/scores_chunk_2_2026-12-29_2109.json": {
-      "path": "/Users/sumanramanpoudel/actions-runner-mmm/_work/MMM/MMM/reports/scores_chunk_2_2026-12-29_2109.json",
+    "/Users/sumanramanpoudel/actions-runner-mmm/_work/MMM/MMM/reports/scores_chunk_2_2026-12-30_2112.json": {
+      "path": "/Users/sumanramanpoudel/actions-runner-mmm/_work/MMM/MMM/reports/scores_chunk_2_2026-12-30_2112.json",
       "present": true,
-      "sha256": "27f38b24d08e046a64c3b897393b24f3cdc1ab18cfe5a7534e894d6a5744db27",
-      "size_bytes": 1227805
+      "sha256": "6c6899336cab14e8fb86e7df2941ba3566f8b21b84f9a58511438bf0b891cc31",
+      "size_bytes": 1359237
     },
-    "/Users/sumanramanpoudel/actions-runner-mmm/_work/MMM/MMM/reports/scores_chunk_3_2026-12-29_2200.json": {
-      "path": "/Users/sumanramanpoudel/actions-runner-mmm/_work/MMM/MMM/reports/scores_chunk_3_2026-12-29_2200.json",
+    "/Users/sumanramanpoudel/actions-runner-mmm/_work/MMM/MMM/reports/scores_chunk_3_2026-12-30_2201.json": {
+      "path": "/Users/sumanramanpoudel/actions-runner-mmm/_work/MMM/MMM/reports/scores_chunk_3_2026-12-30_2201.json",
       "present": true,
-      "sha256": "e981309fbc55cf5a33d6e46b969850a62840e8d783080158dd8458049768b9e8",
-      "size_bytes": 1229705
+      "sha256": "0abebd0df3b2f13c9c43e66bbc42fa08466fd756351e949dc643b2e24e9882a3",
+      "size_bytes": 1361334
     }
   },
   "data_source_counts": {
     "finnhub": 900,
-    "polygon": 655,
-    "simulated": 1446
+    "polygon": 2069,
+    "simulated": 108
   },
   "market_activity_data_type_counts": {
-    "neutral_default": 1446,
-    "stock_market_proxy": 1555
+    "neutral_default": 108,
+    "stock_market_proxy": 2969
   },
   "fundamentals_quality_counts": {
-    "high": 2559,
-    "none": 3,
-    "partial": 125,
-    "substantial": 314
+    "high": 2824,
+    "none": 2,
+    "partial": 124,
+    "substantial": 127
   },
   "conviction_counts": {
-    "A": 1440,
-    "B": 1433,
-    "C": 128
+    "A": 2870,
+    "B": 81,
+    "C": 126
   },
-  "zero_real_fields_count": 3,
+  "zero_real_fields_count": 2,
   "missing_raw_score_count": 0,
   "global_normalization_applied": true,
   "options_premium_is_real": false,
   "dark_pool_data_is_real": false,
   "latest_json": "raw_data_payload/scanner_runs/latest/all_ticker_scores_latest.json",
   "latest_csv": "raw_data_payload/scanner_runs/latest/all_ticker_scores_latest.csv",
-  "archive_json": "raw_data_payload/scanner_runs/archive/all_ticker_scores_2026-12-30_040212.json",
-  "archive_csv": "raw_data_payload/scanner_runs/archive/all_ticker_scores_2026-12-30_040212.csv"
+  "archive_json": "raw_data_payload/scanner_runs/archive/all_ticker_scores_2026-12-31_040409.json",
+  "archive_csv": "raw_data_payload/scanner_runs/archive/all_ticker_scores_2026-12-31_040409.csv"
 }
